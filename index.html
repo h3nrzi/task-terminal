@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Task Terminal | CLI Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="terminal">
+      <div class="terminal-header">
+        <span class="terminal-title">task-terminal@bash:~</span>
+        <span class="terminal-controls" aria-hidden="true">● ● ●</span>
+      </div>
+      <div class="terminal-content" id="terminalContent">
+        <!-- محتوای پویا توسط TerminalUI اضافه می‌شود -->
+      </div>
+      <div class="terminal-input-line">
+        <span class="prompt" aria-hidden="true">$&nbsp;</span>
+        <input
+          type="text"
+          id="cmdInput"
+          class="cmd-input"
+          autofocus
+          aria-label="Type command"
+          placeholder="Type a command..."
+        />
+      </div>
+    </div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
